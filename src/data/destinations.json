@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "name": "Tokyo, Japan",
+    "country": "Japan",
+    "description": "Experience the vibrant culture of Tokyo with its mix of traditional temples and modern skyscrapers",
+    "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800",
+    "category": "City",
+    "rating": 4.8,
+    "reviews": 1250,
+    "priceRange": "$$$",
+    "bestTime": "March-May, September-November",
+    "highlights": ["Shibuya Crossing", "Senso-ji Temple", "Tokyo Skytree", "Tsukiji Fish Market"],
+    "activities": ["Cultural tours", "Food tasting", "Shopping", "Nightlife"],
+    "hosts": [
+      {
+        "id": 101,
+        "name": "Yuki Tanaka",
+        "rating": 4.9,
+        "languages": ["Japanese", "English"],
+        "specialties": ["Traditional culture", "Local cuisine"],
+        "availability": "March - December"
+      },
+      {
+        "id": 102,
+        "name": "Hiroshi Sato",
+        "rating": 4.7,
+        "languages": ["Japanese", "English", "Korean"],
+        "specialties": ["Modern Tokyo", "Nightlife", "Photography"],
+        "availability": "Year-round"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 201,
+        "name": "Sarah Chen",
+        "age": 28,
+        "from": "Singapore",
+        "interests": ["Photography", "Food", "Culture"],
+        "travelStyle": "Cultural explorer",
+        "availability": "April - June"
+      },
+      {
+        "id": 202,
+        "name": "Marcus Johnson",
+        "age": 32,
+        "from": "Australia",
+        "interests": ["Adventure", "Technology", "Anime"],
+        "travelStyle": "Urban explorer",
+        "availability": "September - November"
+      },
+      {
+        "id": 203,
+        "name": "Priya Sharma",
+        "age": 25,
+        "from": "India",
+        "interests": ["Street food", "Temples", "Shopping"],
+        "travelStyle": "Foodie explorer",
+        "availability": "March - May"
+      },
+      {
+        "id": 204,
+        "name": "David Kim",
+        "age": 29,
+        "from": "South Korea",
+        "interests": ["K-pop", "Technology", "Nightlife"],
+        "travelStyle": "Modern culture seeker",
+        "availability": "July - September"
+      },
+      {
+        "id": 205,
+        "name": "Emma Thompson",
+        "age": 26,
+        "from": "UK",
+        "interests": ["History", "Architecture", "Tea ceremonies"],
+        "travelStyle": "Historical traveler",
+        "availability": "April - June"
+      },
+      {
+        "id": 206,
+        "name": "Carlos Rodriguez",
+        "age": 31,
+        "from": "Mexico",
+        "interests": ["Music", "Dance", "Street art"],
+        "travelStyle": "Creative adventurer",
+        "availability": "October - December"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Bali, Indonesia",
+    "country": "Indonesia",
+    "description": "Discover the tropical paradise of Bali with its stunning beaches, rice terraces, and spiritual atmosphere",
+    "image": "https://images.unsplash.com/photo-1537953773345-d172ccf13cf1?w=800",
+    "category": "Island",
+    "rating": 4.7,
+    "reviews": 2100,
+    "priceRange": "$$",
+    "bestTime": "April-October",
+    "highlights": ["Ubud Rice Terraces", "Tanah Lot Temple", "Mount Batur", "Seminyak Beach"],
+    "activities": ["Yoga retreats", "Surfing", "Temple visits", "Beach hopping"],
+    "hosts": [
+      {
+        "id": 103,
+        "name": "Made Suartika",
+        "rating": 4.8,
+        "languages": ["Indonesian", "English"],
+        "specialties": ["Traditional Balinese culture", "Yoga", "Spa treatments"],
+        "availability": "Year-round"
+      },
+      {
+        "id": 104,
+        "name": "Ni Luh Putu",
+        "rating": 4.6,
+        "languages": ["Indonesian", "English", "German"],
+        "specialties": ["Local cuisine", "Traditional dance", "Arts & crafts"],
+        "availability": "April - September"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 203,
+        "name": "Emma Wilson",
+        "age": 26,
+        "from": "UK",
+        "interests": ["Yoga", "Meditation", "Photography"],
+        "travelStyle": "Spiritual traveler",
+        "availability": "May - August"
+      },
+      {
+        "id": 204,
+        "name": "David Kumar",
+        "age": 30,
+        "from": "Malaysia",
+        "interests": ["Surfing", "Beach sports", "Night markets"],
+        "travelStyle": "Adventure seeker",
+        "availability": "June - September"
+      },
+      {
+        "id": 217,
+        "name": "Sophie Nguyen",
+        "age": 27,
+        "from": "Vietnam",
+        "interests": ["Meditation", "Temples", "Traditional crafts"],
+        "travelStyle": "Mindful traveler",
+        "availability": "April - July"
+      },
+      {
+        "id": 218,
+        "name": "Alex Thompson",
+        "age": 29,
+        "from": "New Zealand",
+        "interests": ["Adventure sports", "Nature", "Photography"],
+        "travelStyle": "Outdoor enthusiast",
+        "availability": "December - March"
+      },
+      {
+        "id": 219,
+        "name": "Maria Santos",
+        "age": 25,
+        "from": "Brazil",
+        "interests": ["Dance", "Music", "Carnival culture"],
+        "travelStyle": "Festive traveler",
+        "availability": "January - April"
+      },
+      {
+        "id": 220,
+        "name": "James Park",
+        "age": 32,
+        "from": "South Korea",
+        "interests": ["Technology", "Gaming", "K-beauty"],
+        "travelStyle": "Digital nomad",
+        "availability": "August - November"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Paris, France",
+    "country": "France",
+    "description": "Fall in love with the City of Light, from the Eiffel Tower to charming cafes along the Seine",
+    "image": "https://images.unsplash.com/photo-1502602898536-47ad22581b52?w=800",
+    "category": "City",
+    "rating": 4.9,
+    "reviews": 3200,
+    "priceRange": "$$$$",
+    "bestTime": "April-June, September-October",
+    "highlights": ["Eiffel Tower", "Louvre Museum", "Notre-Dame Cathedral", "Montmartre"],
+    "activities": ["Museum tours", "River cruises", "Food & wine", "Fashion shopping"],
+    "hosts": [
+      {
+        "id": 105,
+        "name": "Marie Dubois",
+        "rating": 4.9,
+        "languages": ["French", "English", "Spanish"],
+        "specialties": ["Art history", "French cuisine", "Wine tasting"],
+        "availability": "March - November"
+      },
+      {
+        "id": 106,
+        "name": "Jean-Pierre Martin",
+        "rating": 4.7,
+        "languages": ["French", "English", "Italian"],
+        "specialties": ["Photography tours", "Hidden gems", "Local markets"],
+        "availability": "April - October"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 205,
+        "name": "Isabella Rossi",
+        "age": 29,
+        "from": "Italy",
+        "interests": ["Art", "Fashion", "Cuisine"],
+        "travelStyle": "Cultural enthusiast",
+        "availability": "May - July"
+      },
+      {
+        "id": 206,
+        "name": "James Mitchell",
+        "age": 35,
+        "from": "Canada",
+        "interests": ["History", "Architecture", "Street food"],
+        "travelStyle": "History buff",
+        "availability": "June - August"
+      },
+      {
+        "id": 221,
+        "name": "Sophie Laurent",
+        "age": 26,
+        "from": "France",
+        "interests": ["Literature", "Café culture", "Fashion"],
+        "travelStyle": "Romantic wanderer",
+        "availability": "April - June"
+      },
+      {
+        "id": 222,
+        "name": "Diego Fernandez",
+        "age": 28,
+        "from": "Argentina",
+        "interests": ["Tango", "Wine", "Gaucho culture"],
+        "travelStyle": "Passionate explorer",
+        "availability": "November - February"
+      },
+      {
+        "id": 223,
+        "name": "Aisha Hassan",
+        "age": 24,
+        "from": "Morocco",
+        "interests": ["Spices", "Markets", "Architecture"],
+        "travelStyle": "Sensory traveler",
+        "availability": "March - May"
+      },
+      {
+        "id": 224,
+        "name": "Liam O'Sullivan",
+        "age": 30,
+        "from": "Ireland",
+        "interests": ["Pub culture", "Folk music", "Nature"],
+        "travelStyle": "Friendly adventurer",
+        "availability": "May - September"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Santorini, Greece",
+    "country": "Greece",
+    "description": "Experience the breathtaking sunsets and white-washed buildings of this Cycladic island paradise",
+    "image": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800",
+    "category": "Island",
+    "rating": 4.8,
+    "reviews": 1800,
+    "priceRange": "$$$",
+    "bestTime": "April-June, September-October",
+    "highlights": ["Oia Sunset", "Red Beach", "Akrotiri Archaeological Site", "Wine tasting"],
+    "activities": ["Sunset watching", "Volcano tours", "Wine tasting", "Boat excursions"],
+    "hosts": [
+      {
+        "id": 107,
+        "name": "Dimitris Papadopoulos",
+        "rating": 4.8,
+        "languages": ["Greek", "English"],
+        "specialties": ["Local wine", "Island history", "Sunset photography"],
+        "availability": "April - October"
+      },
+      {
+        "id": 108,
+        "name": "Elena Kostas",
+        "rating": 4.7,
+        "languages": ["Greek", "English", "French"],
+        "specialties": ["Traditional cooking", "Island hopping", "Cultural tours"],
+        "availability": "May - September"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 207,
+        "name": "Anna Schmidt",
+        "age": 27,
+        "from": "Germany",
+        "interests": ["Photography", "Romance", "Relaxation"],
+        "travelStyle": "Romantic traveler",
+        "availability": "June - September"
+      },
+      {
+        "id": 208,
+        "name": "Michael Brown",
+        "age": 31,
+        "from": "USA",
+        "interests": ["Adventure", "History", "Food"],
+        "travelStyle": "Explorer",
+        "availability": "July - August"
+      },
+      {
+        "id": 225,
+        "name": "Elena Petrova",
+        "age": 28,
+        "from": "Russia",
+        "interests": ["Literature", "Classical music", "Architecture"],
+        "travelStyle": "Intellectual traveler",
+        "availability": "May - October"
+      },
+      {
+        "id": 226,
+        "name": "Ahmed Al-Rashid",
+        "age": 29,
+        "from": "UAE",
+        "interests": ["Luxury travel", "Desert safaris", "Fine dining"],
+        "travelStyle": "Luxury seeker",
+        "availability": "November - March"
+      },
+      {
+        "id": 227,
+        "name": "Zara Khan",
+        "age": 26,
+        "from": "Pakistan",
+        "interests": ["Mountains", "Traditional crafts", "Tea culture"],
+        "travelStyle": "Heritage explorer",
+        "availability": "April - September"
+      },
+      {
+        "id": 228,
+        "name": "Miguel Torres",
+        "age": 32,
+        "from": "Chile",
+        "interests": ["Wine tasting", "Andes hiking", "Latin culture"],
+        "travelStyle": "Epicurean adventurer",
+        "availability": "October - April"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Machu Picchu, Peru",
+    "country": "Peru",
+    "description": "Journey to the ancient Incan citadel high in the Andes mountains",
+    "image": "https://images.unsplash.com/photo-1587595431973-160d0d94add1?w=800",
+    "category": "Historical Site",
+    "rating": 4.9,
+    "reviews": 950,
+    "priceRange": "$$$",
+    "bestTime": "May-September",
+    "highlights": ["Machu Picchu Citadel", "Inca Trail", "Sacred Valley", "Cusco"],
+    "activities": ["Hiking", "Archaeological tours", "Cultural experiences", "Photography"],
+    "hosts": [
+      {
+        "id": 109,
+        "name": "Carlos Mendoza",
+        "rating": 4.9,
+        "languages": ["Spanish", "English", "Quechua"],
+        "specialties": ["Inca history", "Mountain trekking", "Local culture"],
+        "availability": "May - September"
+      },
+      {
+        "id": 110,
+        "name": "Rosa Gutierrez",
+        "rating": 4.8,
+        "languages": ["Spanish", "English"],
+        "specialties": ["Traditional weaving", "Andean cuisine", "Community tourism"],
+        "availability": "April - October"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 209,
+        "name": "Lisa Wang",
+        "age": 25,
+        "from": "China",
+        "interests": ["Hiking", "History", "Culture"],
+        "travelStyle": "Adventure traveler",
+        "availability": "June - August"
+      },
+      {
+        "id": 210,
+        "name": "Robert Garcia",
+        "age": 33,
+        "from": "Spain",
+        "interests": ["Photography", "Archaeology", "Nature"],
+        "travelStyle": "Cultural explorer",
+        "availability": "May - July"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "New York City, USA",
+    "country": "United States",
+    "description": "Dive into the energy of the Big Apple with its iconic landmarks and diverse neighborhoods",
+    "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800",
+    "category": "City",
+    "rating": 4.6,
+    "reviews": 4100,
+    "priceRange": "$$$$",
+    "bestTime": "April-June, September-November",
+    "highlights": ["Statue of Liberty", "Times Square", "Central Park", "Broadway"],
+    "activities": ["Museum visits", "Broadway shows", "Food tours", "City walks"],
+    "hosts": [
+      {
+        "id": 111,
+        "name": "Jennifer Adams",
+        "rating": 4.7,
+        "languages": ["English", "Spanish"],
+        "specialties": ["NYC history", "Food scene", "Hidden neighborhoods"],
+        "availability": "Year-round"
+      },
+      {
+        "id": 112,
+        "name": "Michael Chen",
+        "rating": 4.5,
+        "languages": ["English", "Mandarin", "Cantonese"],
+        "specialties": ["Chinatown tours", "Photography", "Nightlife"],
+        "availability": "March - November"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 211,
+        "name": "Sofia Patel",
+        "age": 24,
+        "from": "India",
+        "interests": ["Fashion", "Art", "Diversity"],
+        "travelStyle": "Urban explorer",
+        "availability": "April - June"
+      },
+      {
+        "id": 212,
+        "name": "Thomas Anderson",
+        "age": 29,
+        "from": "Sweden",
+        "interests": ["Music", "Architecture", "Food"],
+        "travelStyle": "Creative traveler",
+        "availability": "May - July"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Barcelona, Spain",
+    "country": "Spain",
+    "description": "Immerse yourself in Gaudí's architectural masterpieces and vibrant Catalan culture",
+    "image": "https://images.unsplash.com/photo-1583422409516-2895a77efded?w=800",
+    "category": "City",
+    "rating": 4.7,
+    "reviews": 2800,
+    "priceRange": "$$$",
+    "bestTime": "May-June, September-October",
+    "highlights": ["Sagrada Familia", "Park Güell", "La Rambla", "Gothic Quarter"],
+    "activities": ["Architecture tours", "Beach visits", "Tapas tours", "Gaudi sites"],
+    "hosts": [
+      {
+        "id": 113,
+        "name": "Carmen Rodriguez",
+        "rating": 4.8,
+        "languages": ["Spanish", "Catalan", "English"],
+        "specialties": ["Gaudi architecture", "Catalan cuisine", "Local festivals"],
+        "availability": "April - October"
+      },
+      {
+        "id": 114,
+        "name": "Pablo Martinez",
+        "rating": 4.6,
+        "languages": ["Spanish", "English", "French"],
+        "specialties": ["Wine tasting", "Beach activities", "Nightlife"],
+        "availability": "May - September"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 213,
+        "name": "Olivia Thompson",
+        "age": 26,
+        "from": "Australia",
+        "interests": ["Architecture", "Art", "Beaches"],
+        "travelStyle": "Cultural traveler",
+        "availability": "June - August"
+      },
+      {
+        "id": 214,
+        "name": "Luca Romano",
+        "age": 28,
+        "from": "Italy",
+        "interests": ["Food", "History", "Sports"],
+        "travelStyle": "Foodie traveler",
+        "availability": "July - September"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Amsterdam, Netherlands",
+    "country": "Netherlands",
+    "description": "Explore the charming canals, world-class museums, and progressive culture of Amsterdam",
+    "image": "https://images.unsplash.com/photo-1589634749-719b46eebbce?w=800",
+    "category": "City",
+    "rating": 4.6,
+    "reviews": 1950,
+    "priceRange": "$$$",
+    "bestTime": "April-June, September-October",
+    "highlights": ["Rijksmuseum", "Anne Frank House", "Vondelpark", "Canals"],
+    "activities": ["Museum visits", "Canal cruises", "Bicycle tours", "Coffee culture"],
+    "hosts": [
+      {
+        "id": 115,
+        "name": "Anneke Visser",
+        "rating": 4.7,
+        "languages": ["Dutch", "English", "German"],
+        "specialties": ["Art history", "Bicycle culture", "Local cuisine"],
+        "availability": "April - October"
+      },
+      {
+        "id": 116,
+        "name": "Johan Bakker",
+        "rating": 4.5,
+        "languages": ["Dutch", "English"],
+        "specialties": ["Photography tours", "Hidden gems", "Nightlife"],
+        "availability": "May - September"
+      }
+    ],
+    "travelPartners": [
+      {
+        "id": 215,
+        "name": "Nina Kowalski",
+        "age": 27,
+        "from": "Poland",
+        "interests": ["Art", "History", "Bicycles"],
+        "travelStyle": "Cultural explorer",
+        "availability": "May - July"
+      },
+      {
+        "id": 216,
+        "name": "Felix Mueller",
+        "age": 30,
+        "from": "Germany",
+        "interests": ["Beer culture", "Architecture", "Music"],
+        "travelStyle": "Social traveler",
+        "availability": "June - August"
+      }
+    ]
+  }
+]

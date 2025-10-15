@@ -1,0 +1,123 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  padding: 0 20px;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 0;
+}
+
+.navbar-logo h2 {
+  margin: 0;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu li {
+  margin: 0 1rem;
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: #34495e;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar-menu a:hover {
+  color: #3498db;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+}
+
+.profile-btn, .signin-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  transition: background 0.3s;
+}
+
+.profile-btn {
+  color: #34495e;
+}
+
+.profile-btn:hover {
+  background: #ecf0f1;
+}
+
+.signin-btn {
+  background: #3498db;
+  color: white;
+  font-weight: bold;
+}
+
+.signin-btn:hover {
+  background: #2980b9;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 100%;
+  right: 20px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  padding: 1rem;
+  min-width: 200px;
+  z-index: 1001;
+}
+
+.profile-dropdown p {
+  margin: 0 0 1rem 0;
+  font-weight: bold;
+}
+
+.profile-dropdown button {
+  display: block;
+  width: 100%;
+  background: none;
+  border: none;
+  padding: 0.5rem 0;
+  text-align: left;
+  cursor: pointer;
+  color: #34495e;
+  transition: background 0.3s;
+}
+
+.profile-dropdown button:hover {
+  background: #ecf0f1;
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    display: none;
+  }
+
+  .navbar-actions {
+    flex-direction: column;
+  }
+}
